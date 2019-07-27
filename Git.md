@@ -11,13 +11,13 @@ _Ввиду всех своих преимуществ Git — незамени�
 
 ### Основы
 Для уверенной ежедневной работы с git необходимо знать не так много. Основные команды требующие немедленного изучения:
-1. [clone](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#clone)
-1. [pull](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#pull)
-1. [push / merge](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#push-and-merge)
-1. [add](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#add)
-1. [commit](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#commit)
-1. [branch / checkout](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#branch-and-checkout)
-1. [status / diff](https://github.com/Eenkloppen/Internal-Services-Dock/wiki/_new#status-and-diff)
+1. clone
+1. pull
+1. push / merge
+1. add
+1. commit
+1. branch / checkout
+1. status / diff
 
 ***
 ### Clone
